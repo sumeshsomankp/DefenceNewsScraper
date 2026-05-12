@@ -1,0 +1,36 @@
+sources:
+  - name: Defense News
+    rss_url: https://www.defensenews.com/arc/outboundfeeds/rss/
+    enabled: true
+
+  - name: The War Zone
+    rss_url: https://www.twz.com/feed
+    enabled: true
+
+  - name: Breaking Defense
+    rss_url: https://breakingdefense.com/feed/
+    enabled: true
+
+  - name: War on the Rocks
+    rss_url: https://warontherocks.com/feed/
+    enabled: true
+
+  - name: Military Times
+    rss_url: https://www.militarytimes.com/arc/outboundfeeds/rss/
+    enabled: true
+
+  - name: National Defense Magazine
+    rss_url: https://www.nationaldefensemagazine.org/rss/articles.xml
+    enabled: true
+
+  - name: Naval News
+    rss_url: https://www.navalnews.com/feed/
+    enabled: true
+
+  - name: Air Force Magazine
+    rss_url: https://www.airforcemag.com/feed/
+    enabled: true
+
+# To add a new source, copy a block above and set enabled: true.
+# Find the RSS feed URL for a site by visiting <site>/feed or <site>/rss,
+# or look for the RSS icon in the browser. Most news sites publish one.
